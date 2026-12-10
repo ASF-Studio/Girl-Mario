@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>مغامرة النجم الصغير</title>
-<meta name="claude:search" content="لعبة منصات كلاسيكية بأسلوب ألعاب الثمانينات بالعربية: بطل صغير يقفز ويجمع العملات الذهبية والحمراء ويدوس الأعداء عبر 8 مراحل مختلفة (مروج، كهف، صحراء، ثلج، غابة، سماء، بركان، قلعة) مع أشواك ونقاط حفظ وأعداء طائرين. تلعب بالكيبورد أو باللمس بالوضع الأفقي.">
+<meta name="claude:search" content="لعبة منصات كلاسيكية بأسلوب ألعاب الثمانينات بالعربية: بطل صغير يقفز ويجمع العملات الذهبية والحمراء ويدوس الأعداء عبر 8 مراحل مختلفة (مروج، كهف، صحراء، ثلج، غابة، سماء، بركان، قلعة) مع أشواك ونقاط حفظ وأعداء طائرين. تلعب بالكيبورد أو باللمس.">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -19,22 +19,18 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #ov>div{background:#171c30;border:3px solid #7aa8ff;border-radius:14px;padding:20px;max-width:460px;max-height:94%;overflow:auto;text-align:center}
 #ot{font-size:26px;margin:0 0 8px;color:#ffd43b}#od{font-size:14px;line-height:1.7;color:#cfe0ff;margin:0 0 14px}
 button{font:inherit;font-weight:800;border:0;border-radius:10px;color:#fff;background:linear-gradient(#ff5a4a,#c81f18);padding:10px 22px;box-shadow:0 4px 0 rgba(0,0,0,.45);cursor:pointer;touch-action:none}
-#tc{position:absolute;inset:auto 0 12px 0;direction:ltr;display:flex;justify-content:space-between;align-items:flex-end;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));z-index:4;pointer-events:none}
-#pd{display:flex;width:210px;height:92px;border-radius:46px;background:rgba(20,24,38,.55);border:2px solid rgba(150,190,255,.7);pointer-events:auto;touch-action:none;overflow:hidden}
-#pd i{flex:1;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:30px;color:#cfe0ff}
-#pd.l i:first-child,#pd.r i:last-child{background:rgba(122,168,255,.5)}
-#ab{display:flex;gap:14px;align-items:flex-end;pointer-events:auto}
-#ab button{border-radius:50%;border:2px solid rgba(255,255,255,.6);box-shadow:none;font-size:16px;padding:0}
-#bj{width:92px;height:92px;background:rgba(229,37,33,.8)}
-#bu{width:64px;height:64px;background:rgba(20,24,38,.65)}
-#ab button.on{filter:brightness(1.5)}
-#bu.on{background:rgba(60,160,90,.8)}
-#rot{position:fixed;inset:0;z-index:20;background:#0b0f1e;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-size:20px;font-weight:800;text-align:center;padding:20px}
-#rot span{font-size:60px;display:block;animation:rt 1.6s ease-in-out infinite}
-@keyframes rt{0%,30%{transform:rotate(0)}70%,100%{transform:rotate(-90deg)}}
-@media (orientation:portrait) and (pointer:coarse){#rot{display:flex}}
+#tc{position:absolute;inset:auto 0 max(10px,env(safe-area-inset-bottom)) 0;direction:ltr;display:flex;justify-content:space-between;align-items:flex-end;padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));z-index:4;pointer-events:none}
+#pd{display:flex;width:146px;height:62px;border-radius:31px;background:rgba(20,24,38,.42);border:1.5px solid rgba(150,190,255,.45);backdrop-filter:blur(4px);pointer-events:auto;touch-action:none;overflow:hidden}
+#pd i{flex:1;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px;color:rgba(207,224,255,.85)}
+#pd.l i:first-child,#pd.r i:last-child{background:rgba(122,168,255,.42)}
+#ab{display:flex;gap:10px;align-items:flex-end;pointer-events:auto}
+#ab button{border-radius:50%;border:1.5px solid rgba(255,255,255,.42);backdrop-filter:blur(4px);box-shadow:none;font-size:13px;padding:0}
+#bj{width:64px;height:64px;background:rgba(229,37,33,.62)}
+#bu{width:48px;height:48px;background:rgba(20,24,38,.45)}
+#ab button.on{filter:brightness(1.35)}
+#bu.on{background:rgba(60,160,90,.65)}
 @media (pointer:fine){#tc{display:none}}
-@media (max-height:450px){#ov>div{padding:12px}#ot{font-size:20px;margin-bottom:4px}#od{font-size:12px;line-height:1.5;margin-bottom:8px}}
+@media (max-height:450px){#ov>div{padding:12px}#ot{font-size:20px;margin-bottom:4px}#od{font-size:12px;line-height:1.5;margin-bottom:8px}#tc{bottom:max(6px,env(safe-area-inset-bottom))}#pd{width:136px;height:54px;border-radius:27px}#bj{width:56px;height:56px}#bu{width:44px;height:44px}}
 </style>
 </head>
 <body>
@@ -44,10 +40,9 @@ button{font:inherit;font-weight:800;border:0;border-radius:10px;color:#fff;backg
 <div id="tc"><div id="pd"><i>◀</i><i>▶</i></div><div id="ab"><button id="bu">ركض</button><button id="bj">قفز</button></div></div>
 <div id="ov"><div><h2 id="ot"></h2><p id="od"></p><button id="ob"></button></div></div>
 </div>
-<div id="rot"><span>📱</span>دوّر جوالك بالعرض عشان تلعب</div>
 <script>
 const T=32,R=16,FL=13,cv=document.getElementById('c'),X=cv.getContext('2d'),$=i=>document.getElementById(i);
-const K={l:0,r:0,run:0,jp:0,jh:0},por=matchMedia('(orientation:portrait) and (pointer:coarse)'),coarse=matchMedia('(pointer:coarse)').matches;
+const K={l:0,r:0,run:0,jp:0,jh:0},coarse=matchMedia('(pointer:coarse)').matches;
 let A,mute=0,g,cols,lvl=0,sc=0,cn=0,lv=3,mode='t',tm=300,tA=0,anim=0,cam=0,shake=0,P,E,I,Co,Pt,Pp,Bm,Cr,Q,FC,mt,ckc=0,ckOn=0,bn=null,cmb=0,cmt=0;
 const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
 function snd(f,d,t='square',v=.05,s=0,dl=0){if(mute)return;try{A=A||new AudioContext();if(A.state=='suspended')A.resume();const n=A.currentTime+dl,o=A.createOscillator(),k=A.createGain();o.type=t;o.frequency.setValueAtTime(f,n);if(s)o.frequency.exponentialRampToValueAtTime(s,n+d);k.gain.setValueAtTime(.0001,n);k.gain.linearRampToValueAtTime(v,n+.01);k.gain.exponentialRampToValueAtTime(.0001,n+d);o.connect(k);k.connect(A.destination);o.start(n);o.stop(n+d+.02)}catch(e){}}
@@ -168,7 +163,6 @@ function rst(){sc=cn=0;lv=3;lvl=0;P=null;build(0)}
 function show(t,d,b,f){$('ot').textContent=t;$('od').textContent=d;const bt=$('ob');bt.textContent=b;bt.onclick=()=>{$('ov').style.display='none';f()};$('ov').style.display='flex'}
 function pause(){if(mode=='p'){mode='z';show('إيقاف مؤقت','اضغط P للمتابعة','متابعة',()=>mode='p')}else if(mode=='z'){$('ov').style.display='none';mode='p'}}
 function hud(){$('hs').textContent=String(sc).padStart(6,'0');$('hc').textContent='×'+cn;$('hl').textContent='المرحلة '+(lvl+1)+'/'+LV.length;$('ht').textContent=Math.max(0,tm);$('hv').textContent='♥ '+lv}
-function fs(){if(!coarse)return;try{const d=document.documentElement,r=(d.requestFullscreen||d.webkitRequestFullscreen).call(d);Promise.resolve(r).then(()=>screen.orientation.lock('landscape')).catch(()=>{})}catch(e){}}
 
 function bg(W,H,s){const t=LV[lvl],gd=X.createLinearGradient(0,0,0,H);gd.addColorStop(0,t.sky[0]);gd.addColorStop(1,t.sky[1]);X.fillStyle=gd;X.fillRect(0,0,W,H);
  if(t.sun){const sy=t.sun==2?H*.6:70*s,sg=X.createRadialGradient(W*.8,sy,4,W*.8,sy,110*s);sg.addColorStop(0,t.sun==2?'rgba(255,200,120,.95)':'rgba(255,240,150,.95)');sg.addColorStop(1,'rgba(255,240,150,0)');X.fillStyle=sg;X.fillRect(0,0,W,H)}
@@ -211,7 +205,7 @@ function draw(){
  if(bn){X.globalAlpha=Math.max(0,Math.min(1,bn.t*2,(2.4-bn.t)*3));X.font='800 '+H*.08+'px Cairo,sans-serif';X.lineWidth=H*.012;X.strokeStyle='#141826';X.fillStyle='#ffd43b';X.textAlign='center';X.strokeText(bn.s,W/2,H*.32);X.fillText(bn.s,W/2,H*.32);X.globalAlpha=1}}
 let last=performance.now();
 function loop(n){const dt=Math.min(.05,(n-last)/1000);last=n;anim+=dt;
- if(mode=='p'&&!por.matches){tA+=dt;if(tA>=1){tA-=1;tm--;if(tm<=0&&!P.dead)die()}upP(dt);if(mode=='p'){upE(dt);upI(dt)}}
+ if(mode=='p'){tA+=dt;if(tA>=1){tA-=1;tm--;if(tm<=0&&!P.dead)die()}upP(dt);if(mode=='p'){upE(dt);upI(dt)}}
  if(mode!='z')fx(dt);hud();draw();requestAnimationFrame(loop)}
 
 /* منع التكبير */
@@ -227,7 +221,7 @@ addEventListener('keydown',e=>{const k=e.code;if((e.ctrlKey||e.metaKey)&&['Equal
  if(k=='KeyP'||k=='Escape')pause();if(k=='KeyM')mute^=1});
 addEventListener('keyup',e=>{const k=e.code;if(k=='ArrowLeft'||k=='KeyA')K.l=0;if(k=='ArrowRight'||k=='KeyD')K.r=0;if(k=='ShiftLeft'||k=='ShiftRight'||k=='KeyX')K.run=0;if(k=='Space'||k=='ArrowUp'||k=='KeyW'||k=='KeyZ')K.jh=0});
 
-/* تحكم اللمس: باد يمين/يسار تقدر تنزلق عليه بإصبعك + قفز كبير + ركض بالضغطة */
+/* تحكم اللمس: باد يمين/يسار تقدر تنزلق عليه بإصبعك + قفز + ركض بالضغطة */
 const pd=$('pd'),pm=e=>{const x=(e.clientX-pd.getBoundingClientRect().left)/pd.offsetWidth;K.l=x<.46?1:0;K.r=x>.54?1:0;pd.className=K.l?'l':K.r?'r':''};
 pd.addEventListener('pointerdown',e=>{e.preventDefault();pd.setPointerCapture(e.pointerId);pm(e)});
 pd.addEventListener('pointermove',e=>{if(pd.hasPointerCapture(e.pointerId))pm(e)});
@@ -239,7 +233,7 @@ if(coarse){K.run=1;$('bu').classList.add('on')}
 $('pb').addEventListener('pointerdown',e=>{e.preventDefault();pause()});
 
 build(0);mode='t';
-show('مغامرة النجم الصغير','8 مراحل مختلفة: مروج، كهف، صحراء، ثلج، غابة، سماء، بركان وقلعة. اقفز على الأعداء، اجمع العملات (الحمراء بـ 500)، تجنب الأشواك، والتقط الجوهرة لتكبر. الأسهم أو A D للحركة، مسافة للقفز، Shift للركض، P للإيقاف. بالجوال: العب بالعرض.','ابدأ اللعب',()=>{mode='p';music();bn={t:2.4,s:'المرحلة 1 — '+LV[0].n};fs()});
+show('مغامرة النجم الصغير','8 مراحل مختلفة: مروج، كهف، صحراء، ثلج، غابة، سماء، بركان وقلعة. اقفز على الأعداء، اجمع العملات (الحمراء بـ 500)، تجنب الأشواك، والتقط الجوهرة لتكبر. الأسهم أو A D للحركة، مسافة للقفز، Shift للركض، P للإيقاف.','ابدأ اللعب',()=>{mode='p';music();bn={t:2.4,s:'المرحلة 1 — '+LV[0].n}});
 requestAnimationFrame(loop);
 </script>
 </body>
